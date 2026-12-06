@@ -1,7 +1,5 @@
 # StudyFlow
-Auxilia os alunos
-
-> **Antes de tudo.** Este é o modelo do Projeto Integrador de Análise e Projeto de Sistemas. Se você está lendo isto no seu próprio repositório, deu certo. Troque o título acima pelo nome do seu sistema e por uma frase que diga o que ele faz, preencha a autoria e o cliente e apague este aviso.
+Plataforma web de acompanhamento de reforço escolar, notas de recuperação e preparação para o PSS.
 
 Projeto Integrador de Análise e Projeto de Sistemas, 2026.
 IFPR, Centro de Referência Ponta Grossa. Técnico em Informática Integrado ao Ensino Médio.
@@ -9,8 +7,8 @@ IFPR, Centro de Referência Ponta Grossa. Técnico em Informática Integrado ao 
 **Autoria:** Fabricio Candido Ferreira
 
 **Cliente:** Veiga, o Diretor da escola
-## Apresentação do projeto
 
+## Apresentação do projeto
 
 A nossa escola está enfrentando um problemão: muitos alunos estão ficando de recuperação em várias matérias. Para tentar resolver isso, o Diretor Veiga ajuda a gurizada direto, dando apoio nos estudos para as provas, nas tarefas do dia a dia e também na preparação para o PSS. O problema é que fazer todo esse acompanhamento na mão é bem difícil e cansativo.
 
@@ -32,8 +30,8 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 | 4.2.3 Modelagem de Classes | [docs/4.2.3-classes.md](docs/4.2.3-classes.md) | ✅ |
 | 4.2.4 Modelagem de Sequência | [docs/4.2.4-sequencia.md](docs/4.2.4-sequencia.md) | ✅ |
 | 4.2.5 Modelagem de Atividade | [docs/4.2.5-atividade.md](docs/4.2.5-atividade.md) | ✅ |
-| 4.2.6 Modelagem de Banco de Dados | [docs/4.2.6-banco-de-dados.md](docs/4.2.6-banco-de-dados.md) | ⬜ |
-| 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ⬜ |
+| 4.2.6 Modelagem de Banco de Dados | [docs/4.2.6-banco-de-dados.md](docs/4.2.6-banco-de-dados.md) | ✅ |
+| 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ✅ |
 
 ## Tecnologias
 
@@ -41,7 +39,7 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 
 ## Demonstração
 
-> 🔒 Preenchida na Aula 29, junto com a seção 4.2.7. Aqui entra a imagem da tela principal do protótipo.
+![Tela principal](prototipos/tela-1.png)
 
 ## Como este repositório funciona
 
