@@ -53,7 +53,7 @@ Os diagramas vão para `diagramas/`, sempre em dois arquivos com o mesmo nome. O
 
 A pasta [`exemplo-bibliotech/`](exemplo-bibliotech/) tem as seções do BiblioTech já resolvidas, com os mesmos nomes de arquivo do seu `docs/`. Quando travar, abra a seção do BiblioTech ao lado da sua e pergunte o que eu fiz ali naquele ponto. Copiar a frase trocando o nome do sistema não conta como seção feita.
 
-O exemplo cresce a cada aula no [repositório do modelo](https://github.com/Profe-Berssa-IFPR/2026-APS-modelo/tree/main/exemplo-bibliotech). A cópia que veio para o seu repositório para na seção que existia no dia em que você o criou. Para ver as seções novas, é lá que você olha.
+O exemplo cresce a cada aula no [repositório do modelo](https://github.com). A cópia que veio para o seu repositório para na seção que existia no dia em que você o criou. Para ver as seções novas, é lá que você olha.
 
 ---
 
